@@ -299,7 +299,7 @@ select {
 
 .hero-caption {
     width: min(100%, 1260px);
-    padding: 14px 18px;
+    padding: 9px 16px;
     background: rgb(255 255 255 / 94%);
     color: #0f1111;
     text-align: center;
@@ -307,21 +307,23 @@ select {
 }
 
 .hero-caption h1 {
-    margin: 0 0 5px;
-    font-size: clamp(16px, 2vw, 22px);
+    margin: 0 0 3px;
+    font-size: clamp(16px, 1.8vw, 20px);
     font-weight: 700;
+    line-height: 1.2;
 }
 
 .hero-caption p {
-    margin: 0 0 8px;
+    margin: 0 0 5px;
     color: #565959;
-    font-size: clamp(12px, 1.25vw, 15px);
+    font-size: clamp(11px, 1.1vw, 14px);
+    line-height: 1.35;
 }
 
 .hero-caption a,
 .category-card > a {
     color: #007185;
-    font-size: 13px;
+    font-size: 12px;
 }
 
 .hero-caption a:hover,
@@ -331,7 +333,7 @@ select {
 }
 
 .hero-caption a span {
-    font-size: 18px;
+    font-size: 16px;
     vertical-align: -1px;
 }
 
@@ -656,7 +658,7 @@ select {
     }
 
     .hero-caption {
-        padding: 12px;
+        padding: 8px 10px;
     }
 
     .shop-section {
@@ -737,16 +739,21 @@ select {
         background-size: auto 150%;
     }
 
+    .hero-caption {
+        padding: 6px 9px;
+    }
+
     .hero-caption h1 {
-        font-size: 17px;
+        font-size: 16px;
     }
 
     .hero-caption p {
-        font-size: 12px;
+        font-size: 11px;
+        line-height: 1.15;
     }
 
     .hero-caption a {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .shop-section {
