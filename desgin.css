@@ -1,8 +1,8 @@
 :root {
     color-scheme: light;
     font-family: Arial, Helvetica, sans-serif;
-    color: #182b28;
-    background: #edf2ef;
+    color: #0f1111;
+    background: #e3e6e6;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
 }
@@ -19,7 +19,7 @@ html {
 body {
     min-width: 320px;
     margin: 0;
-    background: #edf2ef;
+    background: #e3e6e6;
 }
 
 a {
@@ -52,7 +52,7 @@ select {
 .navbar {
     min-height: 64px;
     padding: 5px 18px;
-    background: #173a35;
+    background: #131921;
     display: flex;
     align-items: center;
     gap: 7px;
@@ -70,10 +70,10 @@ select {
 }
 
 .nav-logo {
-    width: 150px;
+    width: 112px;
     height: 48px;
     padding: 5px 6px 0;
-    flex: 0 0 150px;
+    flex: 0 0 112px;
     display: flex;
     align-items: center;
 }
@@ -132,8 +132,8 @@ select {
 }
 
 .nav-search:focus-within {
-    border-color: #d3e67b;
-    box-shadow: 0 0 0 2px #d3e67b;
+    border-color: #ff9900;
+    box-shadow: 0 0 0 2px #f90;
 }
 
 .search-select {
@@ -160,27 +160,15 @@ select {
     width: 47px;
     flex: 0 0 47px;
     border: 0;
-    background: #d3e67b;
-    color: #173a35;
+    background: #febd69;
+    color: #111;
     font-size: 30px;
     line-height: 1;
     cursor: pointer;
 }
 
 .search-button:hover {
-    background: #c4dc59;
-}
-
-.demo-badge {
-    padding: 7px 10px;
-    border: 1px solid #9dbbb4;
-    border-radius: 999px;
-    color: #e9f2ee;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    white-space: nowrap;
+    background: #f3a847;
 }
 
 .nav-language {
@@ -227,7 +215,7 @@ select {
 .subnav {
     min-height: 39px;
     padding: 0 18px;
-    background: #24534b;
+    background: #232f3e;
     display: flex;
     align-items: center;
     gap: 17px;
@@ -300,7 +288,7 @@ select {
     position: relative;
     min-height: clamp(250px, 34vw, 430px);
     background-color: #d7e2e8;
-    background-image: linear-gradient(0deg, rgb(237 242 239 / 78%), transparent 48%), url("electronics.png");
+    background-image: linear-gradient(0deg, rgb(227 230 230 / 72%), transparent 48%), url("Amazon-front-photo.png");
     background-position: center 42%;
     background-size: cover;
     display: flex;
@@ -313,7 +301,7 @@ select {
     width: min(100%, 1260px);
     padding: 9px 16px;
     background: rgb(255 255 255 / 94%);
-    color: #182b28;
+    color: #0f1111;
     text-align: center;
     box-shadow: 0 2px 6px rgb(15 17 17 / 12%);
 }
@@ -327,20 +315,20 @@ select {
 
 .hero-caption p {
     margin: 0 0 5px;
-    color: #52635f;
+    color: #565959;
     font-size: clamp(11px, 1.1vw, 14px);
     line-height: 1.35;
 }
 
 .hero-caption a,
 .category-card > a {
-    color: #23645c;
+    color: #007185;
     font-size: 12px;
 }
 
 .hero-caption a:hover,
 .category-card > a:hover {
-    color: #174940;
+    color: #c45500;
     text-decoration: underline;
 }
 
@@ -384,41 +372,54 @@ select {
     background: #f4f4f4;
 }
 
+.category-card:first-child img {
+    object-position: 83% center;
+}
+
 .category-card > a {
     margin-top: auto;
 }
 
-.demo-notice {
-    padding: 12px 18px;
-    background: #e0eadf;
-    color: #25453e;
+.sign-in-prompt {
+    margin: 12px 0 0;
+    padding: 22px 16px 18px;
+    background: #fff;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.sign-in-prompt p {
+    margin: 0 0 10px;
+    font-size: 13px;
+}
+
+.sign-in-prompt > a {
+    width: min(100%, 230px);
+    min-height: 30px;
+    margin: 0 auto 7px;
+    border: 1px solid #fcd200;
+    border-radius: 4px;
+    background: linear-gradient(#ffe69a, #ffd814);
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 5px 10px;
-    text-align: center;
     font-size: 12px;
-    line-height: 1.4;
-}
-
-.demo-notice strong {
-    color: #173a35;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-}
-
-.eyebrow {
-    color: #23645c !important;
-    font-size: 10px !important;
     font-weight: 700;
-    letter-spacing: 0.12em;
+}
+
+.sign-in-prompt > span {
+    display: block;
+    font-size: 11px;
+}
+
+.sign-in-prompt > span a {
+    color: #007185;
 }
 
 .back-to-top {
     min-height: 49px;
     margin-top: 30px;
-    background: #35685e;
+    background: #37475a;
     color: #fff;
     display: flex;
     align-items: center;
@@ -427,11 +428,11 @@ select {
 }
 
 .back-to-top:hover {
-    background: #24534b;
+    background: #485769;
 }
 
 .footer-main {
-    background: #173a35;
+    background: #232f3e;
     color: #fff;
 }
 
@@ -462,17 +463,10 @@ select {
     line-height: 1.35;
 }
 
-.footer-columns p {
-    margin: 0;
-    color: #d5e0dc;
-    font-size: 13px;
-    line-height: 1.5;
-}
-
 .footer-brand {
     min-height: 82px;
     padding: 16px;
-    border-top: 1px solid #356158;
+    border-top: 1px solid #3a4553;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -484,15 +478,20 @@ select {
     font-size: 20px;
 }
 
-.footer-demo-label {
-    color: #d5e0dc;
+.footer-brand button {
+    min-height: 34px;
+    padding: 0 10px;
+    border: 1px solid #848e99;
+    border-radius: 3px;
+    background: transparent;
+    color: #ddd;
     font-size: 12px;
 }
 
 .footer-bottom {
     min-height: 92px;
     padding: 22px 16px 18px;
-    background: #102a26;
+    background: #131a22;
     color: #ddd;
     text-align: center;
     font-size: 11px;
@@ -504,10 +503,6 @@ select {
     flex-wrap: wrap;
     gap: 16px;
     margin-bottom: 8px;
-}
-
-.footer-bottom p {
-    margin: 0;
 }
 
 @media (min-width: 1600px) {
@@ -688,6 +683,10 @@ select {
         margin-bottom: 11px;
     }
 
+    .sign-in-prompt {
+        margin-top: 6px;
+    }
+
     .footer-columns {
         padding: 30px 20px 24px;
         gap: 20px;
@@ -704,10 +703,6 @@ select {
 
     .nav-logo {
         width: 88px;
-    }
-
-    .nav-logo .brand-wordmark {
-        font-size: 15px;
     }
 
     .nav-account {
@@ -798,9 +793,18 @@ select {
         font-size: 12px;
     }
 
-    .demo-badge {
-        padding: 6px 7px;
-        font-size: 9px;
+    .footer-brand {
+        gap: 8px;
+    }
+
+    .footer-brand .brand-wordmark {
+        margin-right: 2px;
+        font-size: 18px;
+    }
+
+    .footer-brand button {
+        padding: 0 7px;
+        font-size: 11px;
     }
 
     .footer-legal {

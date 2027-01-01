@@ -3,134 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#173a35">
-    <meta name="description" content="A fictional storefront interface demo for browsing sample product collections.">
-    <title>Market Studio — Storefront UI Demo</title>
+    <meta name="theme-color" content="#131921">
+    <meta name="description" content="Explore great deals on everyday essentials, electronics, fashion and more.">
+    <title>Amazon.in: Online Shopping</title>
     <link rel="stylesheet" href="desgin.css">
 </head>
 <body>
-    <header class="site-header" id="top">
+    <header class="site-header">
         <div class="navbar">
-            <a class="nav-logo border" href="#top" aria-label="Market Studio home">
-                <span class="brand-wordmark">Market Studio</span>
+            <a class="nav-logo border" href="#" aria-label="Amazon home">
+                <span class="brand-wordmark">amazon</span>
             </a>
 
-            <div class="nav-address border">
+            <div class="nav-address border" aria-label="Deliver to India">
                 <span class="location-pin" aria-hidden="true">⌖</span>
                 <span class="address-copy">
-                    <span class="add-first">A sample</span>
-                    <strong class="add-second">storefront</strong>
+                    <span class="add-first">Deliver to</span>
+                    <strong class="add-second">India</strong>
                 </span>
             </div>
 
-            <div class="nav-search" role="search">
-                <label class="sr-only" for="search-category">Sample category</label>
-                <select id="search-category" class="search-select" aria-label="Sample category">
+            <form class="nav-search" role="search">
+                <label class="sr-only" for="search-category">Search category</label>
+                <select id="search-category" class="search-select" aria-label="Search category">
                     <option>All</option>
                     <option>Electronics</option>
-                    <option>Style</option>
+                    <option>Fashion</option>
                     <option>Home</option>
                 </select>
-                <label class="sr-only" for="site-search">Search sample collections</label>
-                <input id="site-search" type="search" placeholder="Search sample collections" class="search-input">
-                <button class="search-button" type="button" aria-label="Search demo collections">⌕</button>
-            </div>
+                <label class="sr-only" for="site-search">Search Amazon</label>
+                <input id="site-search" type="search" placeholder="Search Amazon.in" class="search-input">
+                <button class="search-button" type="submit" aria-label="Search">⌕</button>
+            </form>
 
-            <span class="demo-badge">UI demo</span>
-            <a class="nav-cart border" href="#about" aria-label="Demo information">
-                <span class="cart-icon" aria-hidden="true">✦</span>
-                <strong>About</strong>
+            <button class="nav-language border" type="button" aria-label="Language: English">
+                <span aria-hidden="true">🇮🇳</span> EN
+            </button>
+            <a class="nav-account border" href="#">
+                <span>Hello, sign in</span>
+                <strong>Account &amp; Lists</strong>
+            </a>
+            <a class="nav-return border" href="#">
+                <span>Returns</span>
+                <strong>&amp; Orders</strong>
+            </a>
+            <a class="nav-cart border" href="#" aria-label="Cart">
+                <span class="cart-icon" aria-hidden="true">🛒</span>
+                <strong>Cart</strong>
             </a>
         </div>
 
-        <nav class="subnav" aria-label="Sample categories">
-            <a class="nav-all border" href="#collections"><span aria-hidden="true">☰</span> Browse</a>
-            <a class="mobile-delivery border" href="#about">About this demo</a>
+        <nav class="subnav" aria-label="Main navigation">
+            <a class="nav-all border" href="#"><span aria-hidden="true">☰</span> All</a>
+            <a class="mobile-delivery border" href="#">Deliver to India</a>
             <div class="subnav-links">
-                <a href="#electronics">Electronics</a>
-                <a href="#groceries">Groceries</a>
-                <a href="#sports">Sports</a>
-                <a href="#beauty">Beauty</a>
-                <a href="#style">Style</a>
-                <a href="#home">Home</a>
+                <a href="#">Fresh</a>
+                <a href="#">Today's Deals</a>
+                <a href="#">Customer Service</a>
+                <a href="#">Registry</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Sell</a>
             </div>
-            <span class="subnav-promo">Explore the collections</span>
+            <a class="subnav-promo" href="#">Shop deals in Electronics</a>
         </nav>
     </header>
 
     <main>
-        <section class="demo-notice" id="about" aria-label="About this demo">
-            <strong>Independent UI demo</strong>
-            <span>Fictional storefront concept — not affiliated with or endorsed by any retailer. Visual-only controls; no accounts, payments, or orders.</span>
-        </section>
-
-        <section class="hero-section" aria-label="Welcome to the sample storefront">
+        <section class="hero-section" aria-label="Featured deals">
             <div class="hero-caption">
-                <p class="eyebrow">MARKET STUDIO · INTERFACE CONCEPT</p>
-                <h1>A little inspiration for every day.</h1>
-                <p>Browse a visual showcase of sample collections for tech, home, sport, and style.</p>
-                <a href="#collections">Explore the collections <span aria-hidden="true">›</span></a>
+                <h1>Your next great find starts here.</h1>
+                <p>Explore new gadgets, fresh styles, and everyday essentials — all at prices you'll love.</p>
+                <a href="#shop">Explore popular categories <span aria-hidden="true">›</span></a>
             </div>
         </section>
 
-        <section class="shop-section" id="collections" aria-label="Sample collections">
-            <article class="category-card" id="electronics">
-                <h2>Everyday tech</h2>
-                <img src="electronics.png" alt="Sample collection of everyday electronics">
-                <a href="#about">Sample collection</a>
+        <section class="shop-section" id="shop" aria-label="Shop popular categories">
+            <article class="category-card">
+                <h2>Featured deals</h2>
+                <img src="Amazon-front-photo.png" alt="Everyday health and personal care essentials">
+                <a href="#shop">See more</a>
             </article>
-            <article class="category-card" id="groceries">
-                <h2>Market essentials</h2>
-                <img src="groceries.png" alt="Sample collection of fresh food and pantry essentials">
-                <a href="#about">Sample collection</a>
+            <article class="category-card">
+                <h2>Electronics</h2>
+                <img src="Amazon-3rd-pic.png" alt="Popular electronics and gadgets">
+                <a href="#shop">See more</a>
             </article>
-            <article class="category-card" id="sports">
-                <h2>Get moving</h2>
-                <img src="sports.png" alt="Sample collection of sports and outdoor gear">
-                <a href="#about">Sample collection</a>
+            <article class="category-card">
+                <h2>Grocery essentials</h2>
+                <img src="Amazon-4th-pic.png" alt="Grocery essentials for your home">
+                <a href="#shop">See more</a>
             </article>
-            <article class="category-card" id="beauty">
-                <h2>Care &amp; beauty</h2>
-                <img src="beauty.png" alt="Sample collection of beauty and personal care products">
-                <a href="#about">Sample collection</a>
+            <article class="category-card">
+                <h2>Sports &amp; outdoors</h2>
+                <img src="Amazon-5th-img.jpeg" alt="Sports and outdoor gear">
+                <a href="#shop">See more</a>
             </article>
-            <article class="category-card" id="style">
-                <h2>Personal style</h2>
-                <img src="style.png" alt="Sample collection of clothing and accessories">
-                <a href="#about">Sample collection</a>
+            <article class="category-card">
+                <h2>Beauty picks</h2>
+                <img src="amazon-beauty-item.jpeg" alt="Beauty and personal care products">
+                <a href="#shop">See more</a>
             </article>
-            <article class="category-card" id="home">
-                <h2>At home</h2>
-                <img src="home.png" alt="Sample collection of home and kitchen goods">
-                <a href="#about">Sample collection</a>
+            <article class="category-card">
+                <h2>Style for her</h2>
+                <img src="Amazon women s fashion.jpeg" alt="Women's fashion collection">
+                <a href="#shop">See more</a>
             </article>
+            <article class="category-card">
+                <h2>Style for him</h2>
+                <img src="Amazon-men-fashion.jpeg" alt="Men's fashion collection">
+                <a href="#shop">See more</a>
+            </article>
+            <article class="category-card">
+                <h2>Home &amp; kitchen</h2>
+                <img src="Amazon-home-kitchen.jpeg" alt="Home and kitchen products">
+                <a href="#shop">See more</a>
+            </article>
+        </section>
+
+        <section class="sign-in-prompt" aria-label="Sign in">
+            <p>Sign in for your best experience</p>
+            <a href="#">Sign in securely</a>
+            <span>New to Amazon? <a href="#">Start here.</a></span>
         </section>
     </main>
 
     <footer>
-        <a class="back-to-top" href="#top">Back to top</a>
+        <a class="back-to-top" href="#">Back to top</a>
         <div class="footer-main">
             <div class="footer-columns">
                 <section>
-                    <h2>About the concept</h2>
-                    <p>A fictional storefront layout created as a front-end design exercise.</p>
+                    <h2>Get to Know Us</h2>
+                    <a href="#">About Amazon</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press Releases</a>
+                    <a href="#">Amazon Science</a>
                 </section>
                 <section>
-                    <h2>Demo limitations</h2>
-                    <p>Sample content only. This page has no sign-in, checkout, or order features.</p>
+                    <h2>Make Money with Us</h2>
+                    <a href="#">Sell on Amazon</a>
+                    <a href="#">Sell under Amazon Accelerator</a>
+                    <a href="#">Protect and Build Your Brand</a>
+                    <a href="#">Amazon Global Selling</a>
+                    <a href="#">Become an Affiliate</a>
                 </section>
                 <section>
-                    <h2>Independent project</h2>
-                    <p>Market Studio is a fictional name and is not connected to a real retailer.</p>
+                    <h2>Let Us Help You</h2>
+                    <a href="#">Your Account</a>
+                    <a href="#">Returns Centre</a>
+                    <a href="#">100% Purchase Protection</a>
+                    <a href="#">Amazon App Download</a>
+                    <a href="#">Help</a>
                 </section>
             </div>
             <div class="footer-brand">
-                <span class="brand-wordmark">Market Studio</span>
-                <span class="footer-demo-label">Portfolio interface concept</span>
+                <span class="brand-wordmark">amazon</span>
+                <button type="button">◎ &nbsp; English</button>
+                <button type="button">🇮🇳 &nbsp; India</button>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>Market Studio · Fictional storefront UI demo</p>
+            <div class="footer-legal">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads Privacy Choices</a>
+            </div>
+            <p>© 1996–2026, Amazon.com, Inc. or its affiliates</p>
         </div>
     </footer>
 </body>
