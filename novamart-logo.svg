@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 48" role="img" aria-labelledby="title">
+  <title id="title">NovaMart</title>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M4 24.5C4 12.074 14.074 2 26.5 2S49 12.074 49 24.5 38.926 47 26.5 47 4 36.926 4 24.5Z" fill="#FF9900"/>
+    <path d="M16 29V17l7.2 7.2L30.4 17V29h5V11h-5.1l-7.1 7.2L16.1 11H11v18h5Z" fill="#131921"/>
+    <path d="M13 33c7.8 4.8 19.1 4.8 27 0" stroke="#131921" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="57" y="31" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800" letter-spacing="-1">NovaMart</text>
+</svg>
