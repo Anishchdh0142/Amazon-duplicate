@@ -275,7 +275,7 @@ body {
 ========================= */
 
 .hero-section {
-    background-image: url("CartNova-front-photo.png");
+    background-image: url("Cartnova-front-photo.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -311,7 +311,7 @@ body {
         height: auto;
         min-height: 220px;
 
-        background-image: url("CartNova-front-photo.png");
+        background-image: url("Cartnova-front-photo.png");
         background-size: contain;
         background-position: center top;
         background-repeat: no-repeat;
@@ -417,19 +417,19 @@ body {
 }
 
 .box-img2 {
-    background-image: url("CartNova-3rd-pic.png");
+    background-image: url("Cartnova-3rd-pic.png");
 }
 
 .box-img3 {
-    background-image: url("CartNova-4th-pic.png");
+    background-image: url("Cartnova-4th-pic.png");
 }
 
 .box-img4 {
-    background-image: url("CartNova-5th-img.jpeg");
+    background-image: url("Cartnova-5th-img.jpeg");
 }
 
 .box-img5 {
-    background-image: url("CartNova-beauty-item.jpeg");
+    background-image: url("Cartnova-beauty-item.jpeg");
 }
 
 .box-img6 {
@@ -437,11 +437,11 @@ body {
 }
 
 .box-img7 {
-    background-image: url("CartNova-men-fashion.jpeg");
+    background-image: url("Cartnova-men-fashion.jpeg");
 }
 
 .box-img8 {
-    background-image: url("CartNova-home-kitchen.jpeg");
+    background-image: url("Cartnova-home-kitchen.jpeg");
 }
 
 .box-img:hover,
